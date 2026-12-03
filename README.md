@@ -65,6 +65,9 @@ Press **?** and click anything in the app to see what it does and what the RC-50
 **Play:** five tracks, input FX (recorded into your loops) and track FX (live on the loops).
 ![Play screen](docs/play.png)
 
+**Effects:** ~50 of them, with RC-505-style knobs, so settings from tutorials can be typed straight in. Input FX shape your sound before it's recorded; the track-only ones (Beat Scatter, Beat Repeat, Beat Shift, Vinyl Flick) play live on your loops.
+![All the effects](docs/effects.png)
+
 **Explain mode:** press `?` and click anything to see what it does and what the RC-505 calls it.
 ![Explain mode](docs/explain.png)
 
