@@ -23,6 +23,12 @@ Everything stays on your Mac: no account, nothing collected. The only time it go
 
 When a new version is out, the app shows a green banner. Press **Download**, quit the app, and replace it in Applications with the new one. Your loops, memories and settings stay.
 
+## Uninstall
+
+Download [`Uninstall.command`](Uninstall.command) (also attached to each release), then Control-click it → Open. It quits the app, asks whether to keep your loops and memories, and moves everything to the Trash.
+
+By hand: drag the app to the Trash, and delete `~/Library/Application Support/LoopStation` (your loops, memories and settings).
+
 ## First-time setup (10 minutes)
 
 Open the **Setup and keys** tab and follow the checklist:
