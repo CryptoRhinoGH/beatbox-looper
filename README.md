@@ -1,8 +1,12 @@
-# Looper for Mac
+![Beatbox Looper](docs/banner.png)
 
-A free, RC-505-style live looper for beatboxers. Five loop tracks, input and track effects, memories for your routines, and 66 lessons, all played from the Mac keyboard.
+# Beatbox Looper
+
+A free, RC-505-style live looper for beatboxers on Mac. Five loop tracks, input and track effects, memories for your routines, and 66 lessons, all played from the Mac keyboard.
 
 **[Download the latest version](../../releases/latest)** · **[Full manual (PDF)](manual.pdf)**
+
+![Recording two loops](docs/demo.gif)
 
 ## What you need
 
@@ -55,6 +59,22 @@ Press **?** and click anything in the app to see what it does and what the RC-50
 | `K` | Click on/off |
 | `` ` `` | Tap tempo (hold = previous tempo back) |
 | `?` | Explain mode |
+
+## Screenshots
+
+**Play:** five tracks, input FX (recorded into your loops) and track FX (live on the loops).
+![Play screen](docs/play.png)
+
+**Explain mode:** press `?` and click anything to see what it does and what the RC-505 calls it.
+![Explain mode](docs/explain.png)
+
+**Voice and mic:** set up your mic once, then shape your sound: noise gate, EQ, compressor, de-esser, presets.
+![Voice and mic](docs/voice.png)
+
+**Learn:** 66 lessons, from your first loop to drops, delay bass and vocoder choirs. Each one sets the app up for you.
+![Lessons](docs/learn.png)
+
+A [47-second tour](docs/tour.mp4) of the app.
 
 ## Feedback
 
