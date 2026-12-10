@@ -2,7 +2,7 @@
 
 # Beatbox Looper
 
-A free, RC-505-style live looper for beatboxers on Mac. Five loop tracks, input and track effects, memories for your routines, and 66 lessons, all played from the Mac keyboard.
+A free, RC-505-style live looper for beatboxers on Mac. Five loop tracks, input and track effects, memories for your routines, and 164 lessons, all played from the Mac keyboard.
 
 **[Download the latest version](../../releases/latest)** · **[Full manual (PDF)](manual.pdf)**
 
@@ -50,12 +50,17 @@ Press **?** and click anything in the app to see what it does and what the RC-50
 | Key | What it does |
 |---|---|
 | `1`-`5` | REC/PLAY track 1-5 (empty: record; recording: close the loop; playing: overdub) |
-| `Q W E R T` | STOP (hold about 1 s = clear; UNDO brings it back) |
+| `Q W E R T` | STOP (hold about 1.2 s = clear; UNDO brings it back) |
 | `A S D F G` | UNDO / REDO the last layer |
 | `Space` | ALL START / STOP (hold 2 s = clear all) |
 | `Z X C V` | Input FX A-D on/off (Shift = bank A-D) |
 | `B N M ,` | Track FX A-D on/off (Shift = bank A-D) |
-| `[ ]` / `- =` | Input / track FX knob of the selected effect |
+| `Shift` + `1`-`5` | That track's FX button on/off |
+| `\` / `Shift` + `\` | Next / previous scene (both effect sides' banks) |
+| `[ ]` / `- =` | Input / track FX knob of the selected effect (Shift = bigger steps) |
+| `Tab` (hold) | Trackpad knob: slide one finger, left edge lowest, right edge highest |
+| `I` | Mic In mute (effects keep ringing) |
+| `6 7 8 9 0 Y U O P H J L ; ' .` | Your ASSIGN keys (each does a job you choose) |
 | `K` | Click on/off |
 | `` ` `` | Tap tempo (hold = previous tempo back) |
 | `?` | Explain mode |
@@ -65,7 +70,7 @@ Press **?** and click anything in the app to see what it does and what the RC-50
 **Play:** five tracks, input FX (recorded into your loops) and track FX (live on the loops).
 ![Play screen](docs/play.png)
 
-**Effects:** ~50 of them, with RC-505-style knobs, so settings from tutorials can be typed straight in. Input FX shape your sound before it's recorded; the track-only ones (Beat Scatter, Beat Repeat, Beat Shift, Vinyl Flick) play live on your loops.
+**Effects:** 51 of them, with RC-505-style knobs, so settings from tutorials can be typed straight in. Input FX shape your sound before it's recorded; the track-only ones (Beat Scatter, Beat Repeat, Beat Shift, Vinyl Flick) play live on your loops.
 ![All the effects](docs/effects.png)
 
 **Explain mode:** press `?` and click anything to see what it does and what the RC-505 calls it.
@@ -74,7 +79,7 @@ Press **?** and click anything in the app to see what it does and what the RC-50
 **Voice and mic:** set up your mic once, then shape your sound: noise gate, EQ, compressor, de-esser, presets.
 ![Voice and mic](docs/voice.png)
 
-**Learn:** 66 lessons, from your first loop to drops, delay bass and vocoder choirs. Each one sets the app up for you.
+**Learn:** 164 lessons in 12 paths, from your first loop to trap, dubstep and drum & bass drops, delay bass and vocoder choirs, plus a hands-on course on all 51 effects (knob by knob, on a practice beat you record once), with a Continue button, "Effects by job" and built-in effect presets. Each lesson sets the app up for you.
 ![Lessons](docs/learn.png)
 
 A [47-second tour](docs/tour.mp4) of the app.
